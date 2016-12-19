@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+```<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
@@ -73,4 +73,4 @@
     app.controller('myCtrl', function($scope) {});
 </script>
 </body>
-</html>`
+</html>```
