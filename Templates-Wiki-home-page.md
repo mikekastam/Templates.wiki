@@ -1,3 +1,3 @@
-Welcome to the Templates wiki!
+# Contents:
 - Delete Github repo: https://github.com/mikekastam/YOUR-REPOSITORY/settings
 - [Markdown](https://github.com/mikekastam/Templates/wiki/Markdown "Markdown")
