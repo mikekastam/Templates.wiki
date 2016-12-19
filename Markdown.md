@@ -9,4 +9,4 @@
 
 > \> cd mdFilePath
 >
-> \> gripFilePath\grip -b TODO.md
+> \> gripFilePath\grip -b FILE.md
