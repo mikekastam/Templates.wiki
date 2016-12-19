@@ -1,4 +1,6 @@
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet "adam's-p repo")
+* ## Reference page
+
+  * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet "adam's-p repo")
 
 * ## Instruction to preview md files:
 
