@@ -1,5 +1,7 @@
 ### [Templates Wiki home page](https://github.com/mikekastam/Templates/wiki "Home page")
 
+**[HTML - template.html](https://github.com/mikekastam/Templates/wiki/HTML-template.html "HTML - template.html")**
+
 **[README - template.md](https://github.com/mikekastam/Templates/wiki/README-template.md "README - template.md")**
 
 **[How to Write a Git Commit Message](http://chris.beams.io/posts/git-commit/ "Git Commit Messages")**
