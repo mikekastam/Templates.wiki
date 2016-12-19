@@ -6,6 +6,7 @@
 
 1. Install grip
 2. Run the following commands: 
+
 > \> cd mdFilePath
 >
 > \> gripFilePath\grip -b TODO.md
