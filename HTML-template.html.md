@@ -8,7 +8,7 @@
     <title>Page title</title>
     <!--/////////////////////////////////////////////////////////////////////////////////-->
 
-<!-- Optional -->
+<!-- Optional but good for SEO -->
     <meta name="description" content="Page description">
     <meta name="keywords" content="key phrase 1, key phrase 2, keyword1, keyword2">
     <meta name="author" content="ist.com.gr">
@@ -17,8 +17,7 @@
     
 <!-- Load CSS from file -->
     <link href="css/style.css" rel="stylesheet" type="text/css">
-     <!-- or define CSS here locally (Bad practice) -->
-    <style type="text/css"></style>
+    <style type="text/css"></style> <!-- or define CSS here locally (Bad practice) -->
     <!--/////////////////////////////////////////////////////////////////////////////////-->
 
 <!-- Importing frameworks and libraries is like: -->
